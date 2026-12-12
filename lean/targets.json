@@ -24,6 +24,30 @@
           "value": "这个统一上界控制顶点数增加一时，带符号有根树的等价类数能增长多少倍。"
         }
       },
+      "review": {
+        "boundary_cases": "The first numerator size is two, so the smallest denominator size is one. The paper gives ratios one and three at numerator sizes two and three. At size four the general inequality from the later paper begins to apply.",
+        "correspondence": {
+          "conclusion": "The quotient of the connected tree count at the current size by the count at the previous size is at most four. The Lean proposition also asserts positivity of the preceding count.",
+          "correspondence": "Labeling the vertices of each representative gives a parent tree on a finite set of the same size. Rooted isomorphisms and vertex flips compose to exactly the relation used by the quotient. The rational inequality compares the same counts and agrees with the ordinary ratio comparison because the denominator is positive.",
+          "definitions": "Sections Three and Four, on pages four and six, give the rooted signed isomorphisms, local flips, and connected tree class count. Lean stores each incoming edge sign at its nonroot endpoint and expresses the quotient relation by a permutation and a Boolean mask on parents.",
+          "hypotheses": "The numerator size ranges over all integers starting at two. Each representative has a root, every vertex reaches that root, and the preceding size is positive, so it supports an all-positive rooted path.",
+          "reviewer": "site-review-fgpS5kR2MuT4-7D6yajvG5OWIY4-cmIG7-2PEsUEzXA",
+          "scope": "The connected-tree upper bound is one independently answerable part of Question Four point Five. Kim and Park give a written proof for the whole index range in the paragraph after Theorem One point Two.",
+          "source_statement": "Question Four point Five on page seven of the first preprint by Cho, Lee, Masuda, and Park asks about increase and boundedness by four for both the connected tree and forest sequences. This target takes the connected tree upper-bound clause."
+        },
+        "dependencies": "The target imports Mathlib for finite vertices, permutations, quotients, natural cardinality, and rational arithmetic. The definition is self-contained. The later written proof supplies literature evidence for the upper bound.",
+        "domains": "Sizes are natural numbers. A tree of a given size uses a finite vertex set of that cardinality, and the positive integer counts are compared by division in the rationals.",
+        "evidence": {
+          "audit_sha256": "9c3275322bb98494880c485380281ca7f6e73f9c1416a3c4ad6316dbe6d907f6",
+          "owner_pull_request": 1,
+          "proposal_sha256": "90c17d1e9f87f4c0396af02bf1d44a430df63eff241f49d22aa19a05af3f6d9a"
+        },
+        "nonvacuity": "Every positive size admits a rooted path with all edges positive. This supplies an inhabitant of the quotient at each denominator size and finiteness makes its natural cardinality positive.",
+        "preparer": "site-publication-8d8888683bea55b4928a8ec8c4d5ea5808cbd257",
+        "reviewer": "site-review-fgpS5kR2MuT4-7D6yajvG5OWIY4-cmIG7-2PEsUEzXA",
+        "source_sha256": "471c349cfc71ea84bd33552bb9b0db751e61bab2436722e95e9406cef7b1429d",
+        "target_digest": "b4c11c2f05793b7429dbf51200b625c08e863baaac0b80edd5e65344fab9e3d1"
+      },
       "source": {
         "authors": [
           "Yunhyung Cho",
@@ -37,7 +61,7 @@
         "revision": "8d8888683bea55b4928a8ec8c4d5ea5808cbd257",
         "sha256": "471c349cfc71ea84bd33552bb9b0db751e61bab2436722e95e9406cef7b1429d"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "b4c11c2f05793b7429dbf51200b625c08e863baaac0b80edd5e65344fab9e3d1"
     }
   }
