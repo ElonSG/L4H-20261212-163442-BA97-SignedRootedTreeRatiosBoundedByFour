@@ -9,5 +9,36 @@
   "harness_revision": "cf9d775bf15aa5f62dc9b0f89fcf0de95401c122",
   "repository": "lean4human/L4H-20261212-163442-BA97-SignedRootedTreeRatiosBoundedByFour",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "Is the ratio of consecutive counts bounded above by four for every integer $n\\ge 2$?\n\n$$\\frac{t_n}{t_{n-1}}\\le 4.$$",
+          "title": "An upper bound of four for consecutive signed rooted tree ratios",
+          "value": "The uniform bound controls how much the number of signed rooted tree classes can grow when the number of vertices increases by one."
+        },
+        "zh": {
+          "statement": "对每个整数 $n\\ge 2$，相邻两项计数的比值是否都以四为上界？\n\n$$\\frac{t_n}{t_{n-1}}\\le 4.$$",
+          "title": "带符号有根树相邻计数比值的上界四",
+          "value": "这个统一上界控制顶点数增加一时，带符号有根树的等价类数能增长多少倍。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Yunhyung Cho",
+          "Eunjeong Lee",
+          "Mikiya Masuda",
+          "Seonjeong Park"
+        ],
+        "locator": "Section Four, page seven, Question Four dot Five, the upper bound for the connected-tree ratios.",
+        "path": "README.md",
+        "prior_credit": "Cho, Lee, Masuda, and Park posed this upper-bound question. Eunmi Kim and Seonjeong Park subsequently proved the bound for every index in Theorem One dot Two and the paragraph immediately following it, including the two initial connected-tree ratios.",
+        "revision": "8d8888683bea55b4928a8ec8c4d5ea5808cbd257",
+        "sha256": "471c349cfc71ea84bd33552bb9b0db751e61bab2436722e95e9406cef7b1429d"
+      },
+      "state": "preparing",
+      "target_digest": "b4c11c2f05793b7429dbf51200b625c08e863baaac0b80edd5e65344fab9e3d1"
+    }
+  }
 }
